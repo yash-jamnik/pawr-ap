@@ -1,0 +1,2 @@
+# Load Sysbuild board Kconfig descriptions.
+osource "C:/Users/yeshi/platform-seeedboards/zephyr/boards/arm/xiao_nrf54l15/Kconfig.sysbuild"

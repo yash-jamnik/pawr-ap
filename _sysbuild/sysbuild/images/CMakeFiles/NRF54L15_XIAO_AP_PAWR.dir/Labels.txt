@@ -1,0 +1,13 @@
+# Target labels
+ NRF54L15_XIAO_AP_PAWR
+# Source files and their labels
+D:/NRF54L15_XIAO_AP_PAWR/build/_sysbuild/sysbuild/images/CMakeFiles/NRF54L15_XIAO_AP_PAWR
+D:/NRF54L15_XIAO_AP_PAWR/build/_sysbuild/sysbuild/images/CMakeFiles/NRF54L15_XIAO_AP_PAWR.rule
+D:/NRF54L15_XIAO_AP_PAWR/build/_sysbuild/sysbuild/images/CMakeFiles/NRF54L15_XIAO_AP_PAWR-complete.rule
+D:/NRF54L15_XIAO_AP_PAWR/build/_sysbuild/sysbuild/images/NRF54L15_XIAO_AP_PAWR-prefix/src/NRF54L15_XIAO_AP_PAWR-stamp/NRF54L15_XIAO_AP_PAWR-build.rule
+D:/NRF54L15_XIAO_AP_PAWR/build/_sysbuild/sysbuild/images/NRF54L15_XIAO_AP_PAWR-prefix/src/NRF54L15_XIAO_AP_PAWR-stamp/NRF54L15_XIAO_AP_PAWR-configure.rule
+D:/NRF54L15_XIAO_AP_PAWR/build/_sysbuild/sysbuild/images/NRF54L15_XIAO_AP_PAWR-prefix/src/NRF54L15_XIAO_AP_PAWR-stamp/NRF54L15_XIAO_AP_PAWR-download.rule
+D:/NRF54L15_XIAO_AP_PAWR/build/_sysbuild/sysbuild/images/NRF54L15_XIAO_AP_PAWR-prefix/src/NRF54L15_XIAO_AP_PAWR-stamp/NRF54L15_XIAO_AP_PAWR-install.rule
+D:/NRF54L15_XIAO_AP_PAWR/build/_sysbuild/sysbuild/images/NRF54L15_XIAO_AP_PAWR-prefix/src/NRF54L15_XIAO_AP_PAWR-stamp/NRF54L15_XIAO_AP_PAWR-mkdir.rule
+D:/NRF54L15_XIAO_AP_PAWR/build/_sysbuild/sysbuild/images/NRF54L15_XIAO_AP_PAWR-prefix/src/NRF54L15_XIAO_AP_PAWR-stamp/NRF54L15_XIAO_AP_PAWR-patch.rule
+D:/NRF54L15_XIAO_AP_PAWR/build/_sysbuild/sysbuild/images/NRF54L15_XIAO_AP_PAWR-prefix/src/NRF54L15_XIAO_AP_PAWR-stamp/NRF54L15_XIAO_AP_PAWR-update.rule

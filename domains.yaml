@@ -1,0 +1,7 @@
+default: NRF54L15_XIAO_AP_PAWR
+build_dir: D:/NRF54L15_XIAO_AP_PAWR/build
+domains:
+  - name: NRF54L15_XIAO_AP_PAWR
+    build_dir: D:/NRF54L15_XIAO_AP_PAWR/build/NRF54L15_XIAO_AP_PAWR
+flash_order:
+  - NRF54L15_XIAO_AP_PAWR

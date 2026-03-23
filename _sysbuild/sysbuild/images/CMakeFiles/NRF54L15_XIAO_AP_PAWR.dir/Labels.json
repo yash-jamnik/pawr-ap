@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/NRF54L15_XIAO_AP_PAWR/build/_sysbuild/sysbuild/images/CMakeFiles/NRF54L15_XIAO_AP_PAWR"
+		},
+		{
+			"file" : "D:/NRF54L15_XIAO_AP_PAWR/build/_sysbuild/sysbuild/images/CMakeFiles/NRF54L15_XIAO_AP_PAWR.rule"
+		},
+		{
+			"file" : "D:/NRF54L15_XIAO_AP_PAWR/build/_sysbuild/sysbuild/images/CMakeFiles/NRF54L15_XIAO_AP_PAWR-complete.rule"
+		},
+		{
+			"file" : "D:/NRF54L15_XIAO_AP_PAWR/build/_sysbuild/sysbuild/images/NRF54L15_XIAO_AP_PAWR-prefix/src/NRF54L15_XIAO_AP_PAWR-stamp/NRF54L15_XIAO_AP_PAWR-build.rule"
+		},
+		{
+			"file" : "D:/NRF54L15_XIAO_AP_PAWR/build/_sysbuild/sysbuild/images/NRF54L15_XIAO_AP_PAWR-prefix/src/NRF54L15_XIAO_AP_PAWR-stamp/NRF54L15_XIAO_AP_PAWR-configure.rule"
+		},
+		{
+			"file" : "D:/NRF54L15_XIAO_AP_PAWR/build/_sysbuild/sysbuild/images/NRF54L15_XIAO_AP_PAWR-prefix/src/NRF54L15_XIAO_AP_PAWR-stamp/NRF54L15_XIAO_AP_PAWR-download.rule"
+		},
+		{
+			"file" : "D:/NRF54L15_XIAO_AP_PAWR/build/_sysbuild/sysbuild/images/NRF54L15_XIAO_AP_PAWR-prefix/src/NRF54L15_XIAO_AP_PAWR-stamp/NRF54L15_XIAO_AP_PAWR-install.rule"
+		},
+		{
+			"file" : "D:/NRF54L15_XIAO_AP_PAWR/build/_sysbuild/sysbuild/images/NRF54L15_XIAO_AP_PAWR-prefix/src/NRF54L15_XIAO_AP_PAWR-stamp/NRF54L15_XIAO_AP_PAWR-mkdir.rule"
+		},
+		{
+			"file" : "D:/NRF54L15_XIAO_AP_PAWR/build/_sysbuild/sysbuild/images/NRF54L15_XIAO_AP_PAWR-prefix/src/NRF54L15_XIAO_AP_PAWR-stamp/NRF54L15_XIAO_AP_PAWR-patch.rule"
+		},
+		{
+			"file" : "D:/NRF54L15_XIAO_AP_PAWR/build/_sysbuild/sysbuild/images/NRF54L15_XIAO_AP_PAWR-prefix/src/NRF54L15_XIAO_AP_PAWR-stamp/NRF54L15_XIAO_AP_PAWR-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"NRF54L15_XIAO_AP_PAWR"
+		],
+		"name" : "NRF54L15_XIAO_AP_PAWR"
+	}
+}
